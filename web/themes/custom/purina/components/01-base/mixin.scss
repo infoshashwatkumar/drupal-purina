@@ -1,0 +1,231 @@
+// colors used here
+
+//Primary-colours
+$color-white: #ffffff;
+$color-black: #0e0e0e;
+$color-foundantionTeal: #005363;
+$color-deepTeal: #003d4a;
+//Primary-colours-earthtone
+$color-earth400: #8b5c42;
+$color-earth300: #8b5c42;
+//Seconday Colors
+$color-yellow: #dbb727;
+$color-yellowbutton: #dab72e;
+$color-Purple: #9d4e67;
+$color-primary: #7d0856;
+$color-DarkGray: #404544;
+$color-SageGreen: #85a052;
+$color-Kabul: #6e4237;
+$color-lavender: #807084;
+$color-BlueGrey: #92b6b8;
+//accent colors
+$color-Salmon: #f58872;
+$color-Cyan: #43b2ac;
+//Neutral-colors
+$color-backround: #fcfaf8;
+$color-foreground: #1f2933;
+$color-muted: #f0ede9;
+$color-mutedforeground: #687c8f;
+$color-slider-arrow: #d9d9d9;
+$color-lightblue: #f3f9f9;
+$color-app-background: #fefefe;
+$color-LightGray: #6b7c8f;
+
+//Cards color
+$color-card1: #e8ecdd;
+$color-card2: #edd4db;
+$color-card3: #dae5e3;
+// backgroun color
+
+//while using this use like this @include display-large;
+@mixin extra-large-header {
+  font-family: "OpenSans-ExtraBold";
+  font-size: 180px;
+  text-transform: uppercase;
+  font-weight: 800;
+  @media only screen and (max-width: 850px) {
+    font-size: 90px;
+  }
+  @media only screen and (max-width: 480px) {
+    font-size: 80px;
+    letter-spacing: 0.1px;
+  }
+}
+@mixin hero-header {
+  font-family: "BebasNeue-Regular"; //regular
+  font-size: 72px;
+  line-height: 100%;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  text-transform: uppercase; // Usually needed for Bebas Neue
+  @media only screen and (max-width: 1300px) {
+    font-size: 50px;
+  }
+  @media only screen and (max-width: 1028px) {
+    font-size: 32px;
+    letter-spacing: 2px;
+  }
+}
+@mixin hero-header-blue {
+  font-family: "BebasNeue-Bold"; //bold
+  font-size: 72px;
+  line-height: 100%;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase; // Usually needed for Bebas Neue
+  @media only screen and (max-width: 1300px) {
+    font-size: 50px;
+  }
+  @media only screen and (max-width: 1028px) {
+    font-size: 32px;
+    letter-spacing: 2px;
+  }
+}
+
+@mixin hero-header-mob {
+  font-family: "BebasNeue-Regular"; //regular
+  font-size: 72px;
+  line-height: 100%;
+  letter-spacing: 0.05em;
+  font-weight: 400;
+  text-transform: uppercase; // Usually needed for Bebas Neue
+  @media only screen and (max-width: 1300px) {
+    font-size: 50px;
+  }
+  @media only screen and (max-width: 1028px) {
+    font-size: 40px;
+    letter-spacing: 2px;
+  }
+}
+@mixin header {
+  font-family: "BebasNeue-Regular"; //regular
+  font-size: 52px;
+  text-transform: uppercase; // Usually needed for Bebas Neue
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  @media only screen and (max-width: 1300px) {
+    font-size: 42px;
+  }
+  @media only screen and (max-width: 1024px) {
+    font-size: 24px;
+  }
+}
+@mixin header-mainly-blue {
+  font-family: "BebasNeue-Regular"; //regular
+  font-weight: 400;
+  font-size: 52px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase; // Usually needed for Bebas Neue
+  @media only screen and (max-width: 1300px) {
+    font-size: 42px;
+  }
+  @media only screen and (max-width: 1024px) {
+    font-size: 32px;
+  }
+}
+@mixin sub-header1 {
+  font-family: "BebasNeue-Regular";
+  font-size: 40px;
+  font-weight: 400;
+  text-transform: uppercase; // Usually needed for Bebas Neue
+  @media only screen and (max-width: 1300px) {
+    font-size: 30px;
+  }
+  @media only screen and (max-width: 1024px) {
+    font-size: 24px;
+  }
+}
+
+@mixin sub-header2 {
+  font-family: "OpenSans-Bold"; //bold
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 100%;
+  @media only screen and (max-width: 1300px) {
+    font-size: 20px;
+  }
+  @media only screen and (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+@mixin para {
+  font-family: "OpenSans-Regular"; //regular
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 150%;
+  @media only screen and (max-width: 1300px) {
+    font-size: 18px;
+  }
+  @media only screen and (max-width: 1024px) {
+    font-size: 14px;
+  }
+}
+@mixin bold-text {
+  font-family: "OpenSans-Bold"; //bold
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 150%;
+  @media only screen and (max-width: 1300px) {
+    font-size: 18px;
+  }
+  @media only screen and (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+@mixin heading-bold {
+  font-family: "OpenSans-Bold"; //bold
+  font-weight: 700;
+  font-size: 18px;
+  @media only screen and (max-width: 1300px) {
+    font-size: 16px;
+  }
+}
+
+@mixin SemiBold {
+  font-family: "OpenSans-SemiBold"; //semibold
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 100%;
+  @media only screen and (max-width: 1300px) {
+    font-size: 16px;
+  }
+  @media only screen and (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+@mixin sub-para {
+  font-family: "OpenSans-Regular"; //regular
+  font-weight: 400;
+  font-size: 18px;
+  @media only screen and (max-width: 1300px) {
+    font-size: 16px;
+  }
+}
+
+@mixin button-text {
+  font-family: "OpenSans-Bold"; //bold
+  font-weight: 700;
+  font-size: 16px;
+  @media only screen and (max-width: 1300px) {
+    font-size: 14px;
+  }
+}
+@mixin button-text-regular {
+  font-family: "OpenSans-Regular"; //bold
+  font-weight: 400;
+  font-size: 16px;
+  @media only screen and (max-width: 1300px) {
+    font-size: 14px;
+  }
+}
+@mixin small-text {
+  font-family: "OpenSans-Regular"; //regular
+  font-weight: 700;
+  font-size: 14px;
+  @media only screen and (max-width: 1300px) {
+    font-size: 12px;
+  }
+  @media only screen and (max-width: 768px) {
+    font-size: 14px;
+  }
+}

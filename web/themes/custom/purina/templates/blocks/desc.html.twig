@@ -1,0 +1,56 @@
+{#
+/**
+ * @file
+ * Profile ws custom block.
+ */
+#}
+
+{% set url = url('<current>') %}
+
+{% set difference = miscInfo['home']['timeLeft']|date('U') - "now"|date('U') %}
+{% set differenceDays = (difference / 60 / 60 / 24)|round(0, 'ceil') %}
+
+
+<div class="description">
+	<div class="container">
+		<div class="block__items ">
+			<div class="block__item block__item--left bg--greeny" id="description">
+				{{content.field_description}}
+			</div>
+
+			<div class="block__item block__item--right">
+				<div class="counter">
+					<div class="counter__item">
+						<img class="block__logo" src="/sites/default/files/images/icon-history.png" alt="Logo-circle" width="171">
+						<p class="counter__number">
+							<span class="counter__value" data-count="{{ miscInfo[ 'home' ][ 'stories' ] }}"></span>
+							{# 4865 #}
+						</p>
+						<p class="counter__text">{{ stories_text }}</p>
+						{# histoires déjà racontées #}
+					</div>
+
+					<div class="counter__item">
+						<img class="block__logo" src="/sites/default/files/images/icon-bone.png" alt="Logo-circle" width="54px">
+						<p class="counter__number">
+							<span class="counter__value" data-count="{{ meals_number }}"></span>
+							{# 8500 #}
+						</p>
+						<p class="counter__text">{{ meals_text }}</p>
+						{# repas redistribués #}
+					</div>
+
+					<div class="counter__item">
+						<img class="block__logo" src="/sites/default/files/images/icon-hourglass.png" alt="Logo-circle" width="54px">
+						<p class="counter__number">
+							<span class="counter__value" data-count="{{ differenceDays > 0 ? differenceDays : 0 }}"></span>
+							{# 0 #}
+						</p>
+						<p class="counter__text">{{ days_text }}</p>
+						{# jours restants pour participer #}
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>

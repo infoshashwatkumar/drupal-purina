@@ -1,0 +1,24 @@
+name: "purina custom theme"
+type: theme
+description: "A custom Drupal 11 theme for purina."
+core_version_requirement: ^11
+base theme: bootstrap_barrio
+package: Custom
+
+libraries:
+  - purina/global-styling
+
+regions:
+  header_top: Header Top
+  branding: Branding
+  header_bottom: Header Bottom
+  language: Language
+  social_share: Social Share
+  navigation: Main navigation
+  status: Status
+  search: Search
+  featured: Featured
+  content: Content
+  footer_first: Footer First
+  footer_second: Footer Second
+  footer_bottom: Footer Bottom
